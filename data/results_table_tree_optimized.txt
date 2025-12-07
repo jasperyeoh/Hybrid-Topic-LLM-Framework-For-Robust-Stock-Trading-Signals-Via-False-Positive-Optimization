@@ -1,0 +1,16 @@
+============================================================
+Tree Models Optimization Results
+============================================================
+
+                  Model  Train_Accuracy  Test_Accuracy  Test_AUC  Overfitting_Gap
+ XGBoost (Conservative)        0.636646       0.533156  0.605022         0.103489
+          Tree Ensemble        0.621118       0.522546  0.597590         0.098572
+ RF (Very Conservative)        0.572050       0.503979  0.584192         0.068071
+LightGBM (Conservative)        0.635404       0.530504  0.578562         0.104900
+          RF (Balanced)        0.624845       0.527851  0.565839         0.096993
+    LightGBM (Balanced)        0.759006       0.541114  0.563953         0.217892
+     XGBoost (Balanced)        0.764596       0.554377  0.563221         0.210220
+       RF (Grid Search)        0.629814       0.517241  0.562489         0.112572
+            Extra Trees        0.551553       0.506631  0.560435         0.044921
+
+Generated: 2025-12-05 21:19:43

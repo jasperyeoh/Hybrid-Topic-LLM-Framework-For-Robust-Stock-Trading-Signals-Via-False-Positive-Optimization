@@ -1,0 +1,12 @@
+============================================================
+Focused Optimization Results
+============================================================
+
+                      Model  Train_Accuracy  Test_Accuracy  Test_AUC  Overfitting_Gap
+     XGBoost (Conservative)        0.645342       0.530504  0.608202         0.114838
+       XGBoost (Calibrated)        0.654037       0.503979  0.592833         0.150058
+              Best Ensemble        0.636025       0.514589  0.585487         0.121436
+   Logistic Regression (L2)        0.563975       0.511936  0.556156         0.052039
+Random Forest (Regularized)        0.631677       0.527851  0.554636         0.103826
+
+Generated: 2025-12-05 21:06:09

@@ -1,0 +1,11 @@
+============================================================
+Advanced Optimization Results
+============================================================
+
+                   Model  Train_Accuracy  Test_Accuracy  Test_AUC  Overfitting_Gap
+    XGBoost (Calibrated)        0.555970       0.509284  0.538394         0.046686
+Weighted Voting Ensemble        0.763682       0.509284  0.536030         0.254398
+         XGBoost (Tuned)        0.828980       0.501326  0.530654         0.327654
+       Stacking Ensemble        0.542910       0.506631  0.432275         0.036279
+
+Generated: 2025-12-05 20:56:11

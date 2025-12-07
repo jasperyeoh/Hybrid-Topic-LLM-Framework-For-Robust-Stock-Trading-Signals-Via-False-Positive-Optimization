@@ -1,0 +1,25 @@
+{
+  "analysis_date": "2025-12-05 23:35:41",
+  "baseline_auc": 0.5647694646174632,
+  "optimized_auc": 0.5855429826042898,
+  "improvement": 0.020773517986826584,
+  "statistical_tests": {
+    "mcnemar": {
+      "statistic": 0.64,
+      "p_value": 0.4237107971667936
+    },
+    "bootstrap_auc": {
+      "baseline_mean": 0.5656264550826386,
+      "optimized_mean": 0.5861271403773257,
+      "diff_mean": 0.02050068529468709,
+      "diff_std": 0.024933041923395356,
+      "p_value": 0.2,
+      "ci_lower": -0.02956014750803409,
+      "ci_upper": 0.07137897544803003
+    },
+    "t_test": {
+      "statistic": 25.98817937554046,
+      "p_value": 3.6789784178786645e-114
+    }
+  }
+}

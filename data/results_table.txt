@@ -1,0 +1,17 @@
+============================================================
+Classification Results
+============================================================
+
+                                                      Model Train Accuracy Test Accuracy Test AUC
+                          Baseline (TF-IDF) - Random Forest         1.0000        0.4987   0.5002
+                                Baseline (TF-IDF) - XGBoost         1.0000        0.5358   0.5264
+                                 Topic-Only - Random Forest         1.0000        0.4854   0.4917
+                                       Topic-Only - XGBoost         0.9944        0.4907   0.4843
+                       Sentiment-Only (LLM) - Random Forest         0.6267        0.5385   0.5323
+                             Sentiment-Only (LLM) - XGBoost         0.6180        0.5544   0.5362
+                        Hybrid Model (Ours) - Random Forest         1.0000        0.5146   0.5157
+                              Hybrid Model (Ours) - XGBoost         0.9994        0.5040   0.4977
+Advanced Model (Trend+Interaction+Momentum) - Random Forest         1.0000        0.5199   0.5369
+      Advanced Model (Trend+Interaction+Momentum) - XGBoost         1.0000        0.5358   0.5419
+
+Generated: 2025-12-05 17:04:03
